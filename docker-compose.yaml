@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  minhocabot:
+    build: .
+    container_name: minhocabot
+    env_file:
+      - .env
+    restart: unless-stopped
